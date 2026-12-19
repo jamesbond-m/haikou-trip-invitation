@@ -4,7 +4,8 @@
 
 - 在线页面：<https://jamesbond-m.github.io/haikou-trip-invitation/>
 - 源码：`index.html`、`src.css`、`src.js`
-- 图片素材：`public/images/`
+- 网页加载图片：`public/optimized-images/`（择用更小的 WebP；转码后反而更大的轻量 JPEG 保持原格式）
+- 原始图片备份：`source-originals/`（原始文件字节未改动；目录不进入 Pages 构建）
 - 资料与素材来源及授权状态：[`sources.md`](./sources.md)
 
 ## 本地构建

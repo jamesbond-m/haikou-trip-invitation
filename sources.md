@@ -9,7 +9,13 @@
 - 琼剧非遗资料：中国非物质文化遗产网项目条目 <https://www.ihchina.cn/project_details/13541.html>。
 - 腾讯视频星光大赏直播专题：<https://v.qq.com/live/p/newtopic/377910/index.html>；艺人宣传图来源与授权状态未逐张确认。
 
-## 页面当前使用的图片
+## 原图备份与网页优化副本
+
+30 张原始图片均以原文件名完整保存在仓库根目录 `source-originals/`，未覆盖原图；H5 改为加载 `public/optimized-images/` 中的独立副本。原图合计 11,237,228 bytes（10.72 MiB），页面所用副本合计 4,188,457 bytes（3.99 MiB），减少 62.7%。对转为 WebP 后更小的图片采用 q90 WebP；若 WebP 文件反而更大，则网页副本保留原 JPEG 字节。输出保留原像素尺寸，PNG 透明通道及可用 ICC 色彩配置均保留。原图可从 `source-originals/` 直接恢复。
+
+## 页面图片的原始来源
+
+下表列出原始文件名；网页副本位于 `public/optimized-images/`，文件扩展名可能因采用 WebP 而不同。
 
 | 图片文件 | 来源/画面 | 授权状态 |
 | --- | --- | --- |
